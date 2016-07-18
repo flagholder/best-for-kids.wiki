@@ -6,6 +6,8 @@ This is a place for collecting the best learning resources for kids
 
 * Language
 * Coding
+  - [Scratch](https://scratch.mit.edu/)
+  - [Code](https://studio.code.org/)
   - [Made With Code (Google)](https://www.madewithcode.com/)
 * Nature
 * History
