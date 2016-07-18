@@ -16,3 +16,5 @@ This is a place for collecting the best learning resources for kids
 * History
 * Music
 * Painting
+* Personal Site or Blog
+  - [lizs Early Learning](http://www.lizs-early-learning-spot.com/)
